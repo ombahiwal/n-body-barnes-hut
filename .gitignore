@@ -82,6 +82,12 @@ __pycache__/
 epub_book/
 *.avi
 
+# Large local videos / datasets (GitHub rejects >100MB)
+*.mov
+data/scenario2.csv
+data/scenario2_909981.csv
+final_states/scenario2_save.csv
+
 # Development folder (optional - uncomment if you want to exclude it)
 # development/
 
